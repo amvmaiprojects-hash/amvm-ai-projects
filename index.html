@@ -10,7 +10,7 @@
     header { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 60px 20px; text-align: center; }
     header h1 { font-size: 2.3rem; margin-bottom: 12px; }
     header p { font-size: 1.1rem; max-width: 680px; margin: 0 auto 24px; color: #cbd5e1; }
-    .btn { display: inline-block; background: #22c55e; color: #fff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; }
+    .btn { display: inline-block; background: #22c55e; color: #fff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; cursor: pointer; }
     .container { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
     h2 { text-align: center; font-size: 1.8rem; margin-bottom: 30px; color: #0f172a; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
@@ -30,7 +30,7 @@
   <header>
     <h1>AMVM AI Projects & Growth Automation</h1>
     <p>AI-Powered WhatsApp Marketing, Automated Google Review Management & Daily Promo Packs for Restaurants and Cafes across India.</p>
-    <a class="btn" href="https://wa.me">Start 3-Day Free Trial on WhatsApp</a>
+    <a id="wa-btn" class="btn" href="#">Start 3-Day Free Trial on WhatsApp</a>
   </header>
 
   <div class="container">
@@ -88,6 +88,13 @@
     <p style="margin-top: 6px;">Phone / WhatsApp: +91-9599170520 | <a href="#privacy">Privacy Policy & Terms</a></p>
     <p style="margin-top: 10px; font-size: 0.85rem; color: #94a3b8;">© 2026 AMVM AI Projects. All Rights Reserved.</p>
   </footer>
+
+  <script>
+    const waHost = "wa.me";
+    const waPhone = "919599170520";
+    const waMsg = encodeURIComponent("Hi AMVM Team, I want a 3-Day Free Trial for my restaurant");
+    document.getElementById("wa-btn").href = "https://" + waHost + "/" + waPhone + "?text=" + waMsg;
+  </script>
 
 </body>
 </html>
